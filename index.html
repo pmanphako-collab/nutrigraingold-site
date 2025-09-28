@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NutriGrain Gold — Ancient Grains, Modern Nutrition</title>
+  <meta name="description" content="NutriGrain Gold — mabele-based porridges, probiotic yogurt drinks and PowerShakes. From our soil to your soul." />
+  <style>
+    :root{
+      --gold:#D9A441; --brown:#5a3b20; --cream:#FBF7F0; --muted:#73604b;
+      --max:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#fff 0%,#fbf7f0 100%);color:var(--muted)}
+    .wrap{max-width:var(--max);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--gold),#f2d08b);display:flex;align-items:center;justify-content:center;color:#462f18;font-weight:800;font-family: Georgia, serif}
+    nav a{margin:0 10px;color:var(--brown);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:22px;align-items:center;margin-bottom:28px}
+    .hero-left{padding:26px;border-radius:12px;background:linear-gradient(180deg,rgba(217,164,65,0.06),transparent)}
+    h1{margin:0 0 10px;font-family: Georgia, "Times New Roman", serif;color:var(--brown);font-size:32px}
+    p.lead{margin:0 0 16px;color:#4a3a2a;line-height:1.45}
+    .cta{display:inline-block;padding:10px 16px;background:var(--gold);color:#2b1909;border-radius:10px;font-weight:800;text-decoration:none}
+    .secondary{margin-left:12px;padding:10px 14px;border-radius:10px;border:1px solid rgba(107,79,43,0.12);background:#fff;color:var(--brown)}
+    .hero-right{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,0.06);height:100%}
+    .hero-right img{width:100%;height:100%;object-fit:cover;display:block}
+
+    main{margin:18px 0}
+    h2{font-size:22px;color:var(--brown);margin:0 0 12px}
+    .product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:#fff;border-radius:12px;padding:14px;box-shadow:0 8px 20px rgba(0,0,0,0.06);display:flex;gap:12px;align-items:flex-start}
+    .card img{width:120px;height:120px;object-fit:cover;border-radius:8px}
+    .card h3{margin:0 0 6px;font-size:18px;color:var(--brown)}
+    .tag{color:#6b4f2b;font-weight:700;font-size:13px}
+    .features{margin:8px 0 12px;padding:0;list-style:none;color:#4a3a2a;font-size:14px}
+    .features li{margin:6px 0}
+    .meta{margin-left:auto;text-align:right}
+    .price{font-weight:800;color:var(--brown);margin-bottom:8px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;border:0;background:var(--brown);color:#fff;font-weight:700;cursor:pointer}
+    .btn.secondary{background:#fff;border:1px solid rgba(107,79,43,0.12);color:var(--brown)}
+
+    .sourcing{margin-top:18px;color:#5a4636;font-size:14px}
+    #product-gallery{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    figure{margin:0}
+    figure img{width:100%;height:auto;border-radius:8px;display:block}
+    figcaption{font-size:13px;color:#6b4f2b;margin-top:6px}
+
+    .story{display:flex;gap:18px;align-items:center;margin-top:28px;padding:18px;border-radius:12px;background:linear-gradient(90deg,rgba(217,164,65,0.04),transparent)}
+    .story img{width:320px;height:200px;object-fit:cover;border-radius:8px}
+
+    footer{margin:36px 0 12px;padding-top:20px;border-top:1px solid rgba(107,79,43,0.06);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    .footer-col{min-width:200px}
+
+    /* small screens */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .product-grid{grid-template-columns:1fr}
+      .hero-right{height:200px}
+      .story{flex-direction:column}
+      .story img{width:100%;height:200px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">NG</div>
+        <div>
+          <div style="font-weight:800;color:var(--brown)">NutriGrain Gold</div>
+          <div style="font-size:13px;color:#6b4f2b">Ancient Grains, Modern Nutrition</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a href="#products">Products</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header><!-- Logo preview + download -->
+<div class="logo-download-block">
+  <a href="images/Copilot_20250928_184131.jpg" download="NutriGrainGold-logo.jpg" class="logo-link" aria-label="Download NutriGrain Gold logo">
+    <img src="images/Copilot_20250928_184131.jpg"
+         alt="NutriGrain Gold logo — Rooted in Tradition. Powered by Nature."
+         class="site-logo" width="220" height="66">
+  </a>
+  <div class="logo-meta">
+    <div class="brand-title">NutriGrain Gold</div>
+    <div class="brand-tag">Rooted in Tradition. Powered by Nature.</div>
+    <a href="images/Copilot_20250928_184131.jpg" download="NutriGrainGold-logo.jpg" class="download-btn">Download logo</a>
+  </div>
+</div>
+
+
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-left">
+        <h1 id="hero-heading">From our soil to your soul</h1>
+        <p class="lead">Experience nutrient-rich mabele products crafted for daily energy, gut health, and authentic African taste. Organic options, live probiotics, and ready-to-drink PowerShakes.</p>
+        <a class="cta" href="#products">Shop Products</a>
+        <a class="secondary" href="#story">Learn Our Story</a>
+        <p style="margin-top:12px;font-size:13px;color:#5a4636">Free delivery in selected cities · Available in South Africa and selected international markets</p>
+      </div>
+      <div class="hero-right" aria-hidden="true">
+        <!-- keep your hero image file; update filename if different -->
+        <img src="images/Copilot_20250927_045107 - Copy.jpg" alt="Sorghum harvest scene with products">
+      </div>
+    </section>
+
+    <main>
+      <!-- Products -->
+      <section id="products" aria-labelledby="products-heading">
+        <h2 id="products-heading">Our Products</h2>
+
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="card" data-sku="NG-PORRIDGE-GOAT">
+            <img src="images/Copilot_20250927_024533.jpg" alt="Mabele Instant Porridge with Goat Milk — Vanilla">
+            <div>
+              <h3>Instant Porridge — Goat Milk (Vanilla)</h3>
+              <div class="tag">3 servings · Organic goat milk</div>
+              <ul class="features">
+                <li>High fibre for sustained energy</li>
+                <li>No artificial additives</li>
+                <li>Extra protein; organic goat milk</li>
+              </ul>
+            </div>
+            <div class="meta">
+              <div class="price">R39.90</div>
+              <button class="btn add-to-cart" data-name="Instant Porridge — Goat Milk (Vanilla)" data-price="39.9">Add to cart</button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="card" data-sku="NG-PORRIDGE-ORIG">
+            <img src="images/Copilot_20250927_025147.jpg" alt="NutriGrain Gold Original Instant Porridge">
+            <div>
+              <h3>Original Instant Porridge — High Fibre</h3>
+              <div class="tag">Higher fibre · Sustained energy</div>
+              <ul class="features">
+                <li>Pure ancient grains</li>
+                <li>Approved by dieticians</li>
+                <li>No artificial additives</li>
+              </ul>
+            </div>
+            <div class="meta">
+              <div class="price">R34.90</div>
+              <button class="btn add-to-cart" data-name="Original Instant Porridge — High Fibre" data-price="34.9">Add to cart</button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="card" data-sku="NG-YOGHURT-DRINK">
+            <img src="images/Copilot_20250927_032653.jpg" alt="Mabele Yogurt Drink — Probiotic High Fibre">
+            <div>
+              <h3>Mabele Yogurt Drink — Live Probiotic</h3>
+              <div class="tag">Prebiotic · High fibre · On-the-go</div>
+              <ul class="features">
+                <li>Supports gut health</li>
+                <li>Ancient grain blend</li>
+                <li>Creamy, drinkable porridge</li>
+              </ul>
+            </div>
+            <div class="meta">
+              <div class="price">R24.50</div>
+              <button class="btn add-to-cart" data-name="Mabele Yogurt Drink — Live Probiotic" data-price="24.5">Add to cart</button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="card" data-sku="NG-POWERSHAKE-BANANA">
+            <img src="images/Copilot_20250927_033542.jpg" alt="Mabele PowerShake — Banana">
+            <div>
+              <h3>Mabele PowerShake — Banana</h3>
+              <div class="tag">Ready-to-drink · High protein</div>
+              <ul class="features">
+                <li>High protein + fibre</li>
+                <li>Fun, fruit-forward flavour</li>
+                <li>Organic; twist & enjoy cap</li>
+              </ul>
+            </div>
+            <div class="meta">
+              <div class="price">R29.90</div>
+              <button class="btn add-to-cart" data-name="Mabele PowerShake — Banana" data-price="29.9">Add to cart</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="sourcing">Sourced from sustainable sorghum farms — Purity from our soil to your soul.</p>
+
+        <!-- product gallery -->
+        <div id="product-gallery" aria-hidden="false">
+          <figure>
+            <img src="images/Copilot_20250927_044656 - Copy.jpg" alt="Product collection on wooden surface">
+            <figcaption>Product collection on wooden surface</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/FU92PmdRDLpgmYrgvLCQe.jpeg" alt="Sorghum harvest scene with products">
+            <figcaption>Sorghum harvest scene with products</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/Copilot_20250927_034838.jpg" alt="Production facility and quality control">
+            <figcaption>Production facility and quality control</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/Copilot_20250927_035300 - Copy.jpg" alt="Field team and sourcing">
+            <figcaption>Field team and sourcing</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/Copilot_20250927_035913 - Copy.jpg" alt="Team presenting product line">
+            <figcaption>Team presenting product line</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/Copilot_20250927_044656 - Copy.jpg" alt="Porridge packaging close-up">
+            <figcaption>Porridge packaging close-up</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Story -->
+      <section id="story" class="story" aria-labelledby="story-heading">
+        <img src="images/Copilot_20250927_035300 - Copy.jpg" alt="Field team in sorghum field holding product and harvest">
+        <div>
+          <h2 id="story-heading">Our Story</h2>
+          <p>NutriGrain Gold celebrates mabele, an ancient African grain known for resilience and balanced nutrition. We partner with smallholder farmers to sustainably source sorghum and convert it into convenient, nourishing foods — porridges, probiotic yogurt drinks, and PowerShakes for everyday energy.</p>
+          <p style="margin-top:8px;font-weight:700;color:var(--brown)">From our soil to your soul — nourishing families and supporting local farming communities.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="footer-col">
+        <strong>Contact</strong>
+        <p style="margin:6px 0">Email: info@nutrigraingold.com<br>Phone: +27 11 123 4567<br>Johannesburg, South Africa</p>
+      </div>
+
+      <div class="footer-col">
+        <strong>Follow</strong>
+        <p style="margin:6px 0">Instagram: @nutrigrain_gold<br>Facebook: /NutriGrainGold<br>X: @nutrigrain_gold</p>
+      </div>
+
+      <div class="footer-col">
+        <strong>Values</strong>
+        <p style="margin:6px 0">Sustainable farming · Organic ingredients · Cultural heritage</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Minimal client-side cart behavior; safe placeholder for local testing.
+    document.querySelectorAll('.add-to-cart').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const name = btn.getAttribute('data-name');
+        alert(name + " added to cart (demo). Replace with real checkout integration when ready.");
+      });
+    });
+  </script>
+</body>
+</html>
